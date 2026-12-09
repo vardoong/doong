@@ -9,6 +9,9 @@
 &lt;p&gt;&lt;code&gt;flutter run&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;If both the Simulator and your phone are connected, flutter run asks you to pick one, or you can name it with flutter run -d iPhone.&lt;/p&gt;
 &lt;hr&gt;
+&lt;h2 id="기기-지정"&gt;기기 지정&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;flutter run -d [기기명]&lt;/code&gt;&lt;/p&gt;
+&lt;hr&gt;
 &lt;p&gt;While it&amp;rsquo;s running, type these keys in the terminal where flutter run is running:&lt;/p&gt;</description></item><item><title>짧은 노트 - 빌드 (java/spring)</title><link>https://vardoong.github.io/doong/posts/short-notes/build/</link><pubDate>Thu, 26 Nov 2026 10:37:15 +0900</pubDate><guid>https://vardoong.github.io/doong/posts/short-notes/build/</guid><description>&lt;h1 id="buildgradle"&gt;build.gradle&lt;/h1&gt;
 &lt;h2 id="plugins"&gt;plugins&lt;/h2&gt;
 &lt;h3 id="id-java와-id-java-library-차이"&gt;&lt;code&gt;id 'java'&lt;/code&gt;와 &lt;code&gt;id 'java-library'&lt;/code&gt; 차이&lt;/h3&gt;
