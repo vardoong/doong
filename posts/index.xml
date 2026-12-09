@@ -1,4 +1,38 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Posts on Doong Blog</title><link>https://vardoong.github.io/doong/posts/</link><description>Recent content in Posts on Doong Blog</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Tue, 24 Nov 2026 13:50:42 +0900</lastBuildDate><atom:link href="https://vardoong.github.io/doong/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>짧은 노트 - 설정</title><link>https://vardoong.github.io/doong/posts/short-notes/config/</link><pubDate>Tue, 24 Nov 2026 13:50:42 +0900</pubDate><guid>https://vardoong.github.io/doong/posts/short-notes/config/</guid><description>&lt;h1 id="경고"&gt;경고&lt;/h1&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Posts on Doong Blog</title><link>https://vardoong.github.io/doong/posts/</link><description>Recent content in Posts on Doong Blog</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Wed, 09 Dec 2026 13:21:04 +0900</lastBuildDate><atom:link href="https://vardoong.github.io/doong/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>앱 에뮬레이터 띄우기</title><link>https://vardoong.github.io/doong/posts/apps/emulator/</link><pubDate>Wed, 09 Dec 2026 13:21:04 +0900</pubDate><guid>https://vardoong.github.io/doong/posts/apps/emulator/</guid><description>&lt;h1 id="evulator"&gt;evulator&lt;/h1&gt;
+&lt;h2 id="android-emulator"&gt;Android emulator&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;flutter emulators --launch Medium_Phone_API_37.0&lt;/code&gt;
+&lt;code&gt;flutter run&lt;/code&gt;
+Once the emulator screen appears (about 30 seconds to a minute), flutter run installs and starts the app.&lt;/p&gt;
+&lt;h2 id="ios-simulator"&gt;iOS Simulator&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;open -a Simulator&lt;/code&gt;
+&lt;code&gt;flutter run&lt;/code&gt;
+If both the Simulator and your phone are connected, flutter run asks you to pick one, or you can name it with flutter run -d iPhone.&lt;/p&gt;
+&lt;p&gt;While it&amp;rsquo;s running, type these keys in the terminal where flutter run is running:&lt;/p&gt;</description></item><item><title>짧은 노트 - 빌드 (java/spring)</title><link>https://vardoong.github.io/doong/posts/short-notes/build/</link><pubDate>Thu, 26 Nov 2026 10:37:15 +0900</pubDate><guid>https://vardoong.github.io/doong/posts/short-notes/build/</guid><description>&lt;h1 id="buildgradle"&gt;build.gradle&lt;/h1&gt;
+&lt;h2 id="plugins"&gt;plugins&lt;/h2&gt;
+&lt;h3 id="id-java와-id-java-library-차이"&gt;&lt;code&gt;id 'java'&lt;/code&gt;와 &lt;code&gt;id 'java-library'&lt;/code&gt; 차이&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;id 'java-library'&lt;/code&gt;는 &lt;code&gt;java&lt;/code&gt; 플러그인에 &lt;strong&gt;라이브러리용 기능&lt;/strong&gt;이 더해진 플러그인&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;api&lt;/code&gt;라는 의존성 설정이 추가됨
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;implementation&lt;/code&gt;: 이 모듈 안에서만 쓰는 의존성, 모듈을 갖다 쓰는 쪽에는 노출하지 않음&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;api&lt;/code&gt;: 이 모듈의 공개 API에 포함되는 의존성, 갖다 쓰는 쪽에도 노출함&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;java-library&lt;/code&gt; 내부에서 &lt;code&gt;java&lt;/code&gt;를 적용함
+&lt;ul&gt;
+&lt;li&gt;루트에서 &lt;code&gt;pluginManager.withPlugin('java')&lt;/code&gt; 콜백도 그대로 실행됨&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>짧은 노트 - 환경변수 (java/spring)</title><link>https://vardoong.github.io/doong/posts/short-notes/environment-variables/</link><pubDate>Tue, 24 Nov 2026 14:38:14 +0900</pubDate><guid>https://vardoong.github.io/doong/posts/short-notes/environment-variables/</guid><description>&lt;h1 id="환경-변수"&gt;환경 변수&lt;/h1&gt;
+&lt;h2 id="인텔리제이에서-실행시"&gt;인텔리제이에서 실행시&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;환경 변수는 Run/Debug Configuration 에서 넣으면 됨&lt;/li&gt;
+&lt;li&gt;매번 똑같은 값 넣는거라 귀찮다면?
+&lt;ul&gt;
+&lt;li&gt;Run/Debug Configuration Templates 에서 프로젝트별로 고정&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>짧은 노트 - 설정 (java/spring)</title><link>https://vardoong.github.io/doong/posts/short-notes/config/</link><pubDate>Tue, 24 Nov 2026 13:50:42 +0900</pubDate><guid>https://vardoong.github.io/doong/posts/short-notes/config/</guid><description>&lt;h1 id="경고"&gt;경고&lt;/h1&gt;
 &lt;h2 id="1-hikaripool-1---retrograde-clock-change-detected-soft-evicting-connections-from-pool"&gt;1. HikariPool-1 - Retrograde clock change detected, soft-evicting connections from pool&lt;/h2&gt;
 &lt;h3 id="해결"&gt;해결&lt;/h3&gt;
 &lt;p&gt;로컬 -&amp;gt; 무시&lt;/p&gt;
