@@ -1,7 +1,7 @@
 ---
 date: '2026-11-24T13:50:42+09:00'
 draft: false
-title: "짧은 노트 - 설정"
+title: "짧은 노트 - 설정 (java/spring)"
 ---
 
 # 경고
