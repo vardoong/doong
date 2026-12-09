@@ -26,6 +26,12 @@ If both the Simulator and your phone are connected, flutter run asks you to pick
 
 ---
 
+## 기기 지정
+
+`flutter run -d [기기명]`
+
+---
+
 While it's running, type these keys in the terminal where flutter run is running:
 - r: apply code changes instantly (hot reload)
 - R: restart the app
